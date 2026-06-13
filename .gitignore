@@ -1,0 +1,84 @@
+# ==============================
+# 构建输出
+# ==============================
+target/
+build/
+out/
+
+# ==============================
+# IDE 配置文件
+# ==============================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# VS Code
+.vscode/
+
+# ==============================
+# Java 编译产物
+# ==============================
+*.class
+*.jar
+*.war
+*.ear
+
+# ==============================
+# Maven
+# ==============================
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# ==============================
+# Gradle
+# ==============================
+.gradle/
+gradle-app.setting
+
+# ==============================
+# 日志文件
+# ==============================
+*.log
+logs/
+
+# ==============================
+# 系统/OS 生成文件
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# 环境/敏感配置（可选）
+# ==============================
+# application-local.yml
+# application-dev.yml
+
+# ==============================
+# Node.js（如果前端混用）
+# ==============================
+node_modules/
+npm-debug.log*
+
+# ==============================
+# 临时文件
+# ==============================
+*.swp
+*~
+*.tmp
+*.bak
